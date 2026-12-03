@@ -202,4 +202,3 @@ app.get('/', (req, res) => {
             ? \`<b>Round Over!</b> <button class="btn-blue" onclick="socket.emit('startGame', '\${state.roomId}')">Next Round</button>\`
             : isTurn
               ? (g.hasDrawn ? 'Tap a card below to select, then Discard or Declare' : 'Your Turn: Tap Closed or Open pile to Draw')
-              
